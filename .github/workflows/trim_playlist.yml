@@ -62,7 +62,7 @@ jobs:
 
                   group_counts[group_name] = group_counts.get(group_name, 0) + 1
 
-                  if group_counts[group_name] <= 5:
+                  if group_counts[group_name] <= 15:
                       new_lines.append(line)
 
                       if i + 1 < len(lines):
